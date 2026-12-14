@@ -62,3 +62,19 @@ SHA512: 2b9d721e5647c845023e9ffecc8232a98747ca1bab812366cea55dcdb7192de0a05ab7ea
 Description: IrohDrop — AirDrop-style P2P file sharing on iroh
  (none)
 
+Package: iroh-drop
+Architecture: amd64
+Version: 1.0.5
+Priority: optional
+Maintainer: IrohDrop
+Installed-Size: 22770
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/amd64/irohdrop_1.0.5_amd64.deb
+Size: 9204212
+MD5sum: 51769edc61f578fc43842310030473b9
+SHA1: f5aafb7cfd1555ab63097ed0d3327e5ea253aeed
+SHA256: fa48827dcd27029dccd88470326a5bd26a684e6b11a0591dd90a789e5ab0116c
+SHA512: 670a3387c6def081dbee39f36d877e4eed03769b4bfafaa65a579b3d991d11983a2a70efe2486058adac6f9bbfb66e30f16eaef946a86dfb4cdab775d428190e
+Description: IrohDrop — AirDrop-style P2P file sharing on iroh
+ (none)
+
