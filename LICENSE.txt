@@ -1,0 +1,31 @@
+IrohDrop Binary License
+
+Scope
+
+These terms cover the official IrohDrop binaries and the first-party assets
+distributed with them (the App). They do not grant any rights to IrohDrop's
+source code.
+
+Use
+
+You may install and use the App for personal and commercial purposes.
+
+Flathub distribution
+
+Flathub, its maintainers, and providers acting on its behalf may repackage
+the unmodified IrohDrop binaries for Flatpak and redistribute those packages
+through Flathub and its mirrors. They may adapt the packaging and desktop
+integration and reproduce the App's metadata, icon, and screenshots for its
+listing. This does not allow modifications to the IrohDrop binaries. The
+distributed packages must retain this license and applicable third-party
+notices. The IrohDrop name and logo may be used to identify the App, but not
+to imply endorsement of unrelated products.
+
+Other rights and terms
+
+Separately licensed materials remain subject to their own licenses. Nothing
+in these terms limits rights granted under those licenses. Other rights in
+the App are reserved except where applicable law provides otherwise.
+
+The App is provided as is. Nothing in these terms limits mandatory warranties,
+liability, or other rights under applicable law.
