@@ -1,0 +1,16 @@
+Package: iroh-drop
+Architecture: arm64
+Version: 1.0.1
+Priority: optional
+Maintainer: IrohDrop
+Installed-Size: 19069
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/arm64/irohdrop_1.0.1_arm64.deb
+Size: 9427548
+MD5sum: a8a8ddacb719b01d31640e6494acf49d
+SHA1: c1a33fc13676c817127faeba3a1ec4f03a544ddb
+SHA256: 4ccd542fa3506afd2ba7598d15321e2606f77b6aa03f11773bc9419763ff19ca
+SHA512: b275832d8512153b79fb2f5cf7dc43a374ff9a6f4de71a998510311d43c774012633e878cf767175bc1229966c0db88898551d6e9b749b151cf918ee55d20fcf
+Description: IrohDrop — AirDrop-style P2P file sharing on iroh
+ (none)
+
